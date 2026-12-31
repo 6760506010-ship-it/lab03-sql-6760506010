@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #172033; }
+    .title { font-size: 26px; font-weight: bold; }
+    .head { font-size: 21px; font-weight: bold; fill: white; }
+    .body { font-size: 17px; }
+    .key { font-weight: bold; }
+    .line { stroke: #2c4a73; stroke-width: 3; fill: none; }
+  </style>
+  <rect width="1200" height="560" fill="#f7f9fc"/>
+  <text x="44" y="48" class="title">LAB03 ER Diagram: Student Course Enrollment</text>
+  <g transform="translate(40 120)">
+    <rect width="300" height="330" rx="10" fill="white" stroke="#5275a6" stroke-width="2"/>
+    <path d="M10 0H290Q300 0 300 10V58H0V10Q0 0 10 0Z" fill="#345c91"/>
+    <text x="20" y="38" class="head">students</text>
+    <text x="20" y="92" class="body key">PK id</text>
+    <text x="20" y="135" class="body">code (UNIQUE)</text>
+    <text x="20" y="178" class="body">name</text>
+    <text x="20" y="221" class="body">email (UNIQUE)</text>
+    <text x="20" y="264" class="body">year (CHECK)</text>
+  </g>
+  <g transform="translate(450 120)">
+    <rect width="300" height="330" rx="10" fill="white" stroke="#5275a6" stroke-width="2"/>
+    <path d="M10 0H290Q300 0 300 10V58H0V10Q0 0 10 0Z" fill="#345c91"/>
+    <text x="20" y="38" class="head">enrollments</text>
+    <text x="20" y="92" class="body key">PK id</text>
+    <text x="20" y="135" class="body key">FK student_id</text>
+    <text x="20" y="178" class="body key">FK course_id</text>
+    <text x="20" y="221" class="body">semester</text>
+    <text x="20" y="264" class="body">grade (CHECK)</text>
+    <text x="20" y="305" class="body" style="font-size:14px">UNIQUE (student_id, course_id,</text>
+    <text x="20" y="326" class="body" style="font-size:14px">semester)</text>
+  </g>
+  <g transform="translate(860 120)">
+    <rect width="300" height="330" rx="10" fill="white" stroke="#5275a6" stroke-width="2"/>
+    <path d="M10 0H290Q300 0 300 10V58H0V10Q0 0 10 0Z" fill="#345c91"/>
+    <text x="20" y="38" class="head">courses</text>
+    <text x="20" y="92" class="body key">PK id</text>
+    <text x="20" y="135" class="body">code (UNIQUE)</text>
+    <text x="20" y="178" class="body">name</text>
+    <text x="20" y="221" class="body">credits (CHECK)</text>
+  </g>
+  <path class="line" d="M340 276H450M750 276H860"/>
+  <text x="351" y="264" class="body">1</text><text x="421" y="264" class="body">N</text>
+  <text x="771" y="264" class="body">N</text><text x="836" y="264" class="body">1</text>
+  <text x="40" y="503" class="body">students 1:N enrollments (ON DELETE CASCADE)</text>
+  <text x="640" y="503" class="body">courses 1:N enrollments (ON DELETE NO ACTION)</text>
+  <text x="40" y="542" class="body">อับดุลรอฟาร์ เจ๊ะเลาะ  6760506010</text>
+</svg>
